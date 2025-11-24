@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F0FFF0;
+    text-align: center;
+    padding: 40px;
+}
+
+h1 {
+    color: #2F4F4F;
+}
+
+h2 {
+    color: #2F4F4F;
+}
+
+p {
+    color: #2F4F4F;
+}
+p {
+    color: #2F4F4F;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #DDA0DD;
+    color: #2F4F4F;
+    border: #8B008B;
+    border-radius: 5px;
+    cursor: Pointer;
+}
+
+button:hover {
+    background-color: #EE82EE;
+}
+
+#mensagem {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #2F4F4F;
+}
